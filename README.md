@@ -35,6 +35,10 @@
 
 DeliMeals is a Flutter recipe app with ten food categories. You browse meals by category, open a recipe with ingredients and cooking steps, mark favorites and filter by diet. I built it in 2022 while following a Flutter course. All meal data is hardcoded in the app, so it needs no backend or API key.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/Flutter-Meals-App/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/Flutter-Meals-App" alt="Avatars of the people who contributed to DeliMeals"></a>
+</p>
+
 ---
 
 ## Why DeliMeals
